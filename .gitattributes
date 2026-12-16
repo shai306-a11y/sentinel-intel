@@ -1,0 +1,2 @@
+# byte-exact: ioc.json is checked by size and SHA-256
+*.json -text
